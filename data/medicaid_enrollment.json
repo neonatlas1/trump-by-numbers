@@ -2,9 +2,9 @@
   "id": "medicaid_enrollment",
   "name": "Medicaid & CHIP enrollment",
   "category": "Health & Safety Net",
-  "value": 72946510,
+  "value": 72825749,
   "unit": "people",
-  "as_of": "2026-07",
+  "as_of": "2026-08",
   "direction": "neutral",
   "source": {
     "name": "Centers for Medicare & Medicaid Services",
@@ -456,13 +456,17 @@
     },
     {
       "date": "2026-06",
-      "value": 73654215
+      "value": 73676917
     },
     {
       "date": "2026-07",
-      "value": 72946510
+      "value": 73451276
+    },
+    {
+      "date": "2026-08",
+      "value": 72825749
     }
   ],
-  "last_checked": "2026-11-29",
-  "stale_after": "2027-01-27"
+  "last_checked": "2026-11-30",
+  "stale_after": "2027-02-27"
 }
