@@ -2,19 +2,19 @@
   "id": "approval_rating",
   "name": "Presidential approval",
   "category": "Executive Power & Governance",
-  "value": 34.0,
+  "value": 36.3,
   "unit": "% approve",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-01",
   "direction": "neutral",
-  "disapprove": 62.7,
-  "net": -28.7,
-  "n_polls": 3,
+  "disapprove": 60.7,
+  "net": -24.4,
+  "n_polls": 6,
   "source": {
     "name": "VoteHub poll aggregate (CC-BY)",
     "url": "https://votehub.com/polls/"
   },
   "cadence": "Weekly",
-  "note": "Simple average of 3 national polls (one per pollster, last ~2 weeks). Opinion data, not a government statistic \u2014 the board's one survey-derived metric.",
+  "note": "Simple average of 6 national polls (one per pollster, last ~2 weeks). Opinion data, not a government statistic \u2014 the board's one survey-derived metric.",
   "gallup": {
     "term_quarter": 8,
     "same_quarter": {
@@ -119,8 +119,12 @@
     {
       "date": "2026-11-23",
       "value": 34.0
+    },
+    {
+      "date": "2026-12-01",
+      "value": 36.3
     }
   ],
-  "last_checked": "2026-12-03",
-  "stale_after": "2026-12-07"
+  "last_checked": "2026-12-04",
+  "stale_after": "2026-12-15"
 }
