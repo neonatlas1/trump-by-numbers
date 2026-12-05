@@ -2,9 +2,9 @@
   "id": "interest_on_debt",
   "name": "Interest on the public debt (fiscal-YTD)",
   "category": "Public Finances",
-  "value": 115.5,
+  "value": 245.2,
   "unit": "$B",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "direction": "up_is_bad",
   "source": {
     "name": "U.S. Treasury \u2014 Fiscal Data",
@@ -14,7 +14,7 @@
   "note": "Cumulative interest paid on all federal debt this fiscal year (resets each October). Includes intragovernmental holdings; single months are lumpy.",
   "comparison": {
     "label": "Same period, prior fiscal year",
-    "value": 104.4
+    "value": 200.7
   },
   "series": [
     {
@@ -692,8 +692,12 @@
     {
       "date": "2026-10",
       "value": 115.5
+    },
+    {
+      "date": "2026-11",
+      "value": 245.2
     }
   ],
-  "last_checked": "2026-12-04",
-  "stale_after": "2027-01-09"
+  "last_checked": "2026-12-05",
+  "stale_after": "2027-02-08"
 }

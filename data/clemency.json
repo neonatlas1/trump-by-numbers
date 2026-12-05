@@ -2,12 +2,12 @@
   "id": "clemency",
   "name": "Clemency (pardons & commutations)",
   "category": "Executive Power & Governance",
-  "value": 168,
+  "value": 232,
   "unit": "named grants",
-  "as_of": "2026-11-20",
+  "as_of": "2026-12-02",
   "since": "2025-01-20",
   "direction": "neutral",
-  "individuals_covered_approx": 1668,
+  "individuals_covered_approx": 1732,
   "jan6_proclamation": {
     "individuals_approx": 1500,
     "date": "2025-01-20",
@@ -85,8 +85,12 @@
     {
       "date": "2026-11",
       "value": 168
+    },
+    {
+      "date": "2026-12",
+      "value": 232
     }
   ],
-  "last_checked": "2026-12-04",
-  "stale_after": "2027-03-20"
+  "last_checked": "2026-12-05",
+  "stale_after": "2027-04-01"
 }

@@ -4,7 +4,7 @@
   "category": "Immigration",
   "value": 3,
   "unit": "deaths, FY2027 to date",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "direction": "up_is_bad",
   "fy_counts": {
     "2018": 6,
@@ -67,6 +67,6 @@
       "value": 3
     }
   ],
-  "last_checked": "2026-12-04",
-  "stale_after": "2027-03-04"
+  "last_checked": "2026-12-05",
+  "stale_after": "2027-03-05"
 }
