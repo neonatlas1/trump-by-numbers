@@ -4,14 +4,14 @@
   "category": "Executive Power & Governance",
   "value": 67,
   "unit": "judges",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "since": "2025-01-20",
   "direction": "neutral",
   "comparison": {
     "label": "His first term at the same point",
     "value": 85
   },
-  "biden_same_point": 88,
+  "biden_same_point": 90,
   "aligned": {
     "trump2": [
       {
@@ -996,6 +996,6 @@
       "value": 67
     }
   ],
-  "last_checked": "2026-12-05",
-  "stale_after": "2026-12-19"
+  "last_checked": "2026-12-06",
+  "stale_after": "2026-12-20"
 }
