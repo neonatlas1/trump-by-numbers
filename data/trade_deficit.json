@@ -2,9 +2,9 @@
   "id": "trade_deficit",
   "name": "Trade deficit (goods & services)",
   "category": "Trade & Tariffs",
-  "value": 105.0,
+  "value": 120.3,
   "unit": "$B/mo",
-  "as_of": "2026-09",
+  "as_of": "2026-10",
   "direction": "up_is_bad",
   "baseline": {
     "label": "At inauguration (Jan 2025)",
@@ -1663,7 +1663,7 @@
     },
     {
       "date": "2026-04",
-      "value": 52.9
+      "value": 56.2
     },
     {
       "date": "2026-05",
@@ -1671,21 +1671,25 @@
     },
     {
       "date": "2026-06",
-      "value": 71.2
+      "value": 71.9
     },
     {
       "date": "2026-07",
-      "value": 92.8
+      "value": 88.8
     },
     {
       "date": "2026-08",
-      "value": 105.7
+      "value": 105.3
     },
     {
       "date": "2026-09",
-      "value": 105.0
+      "value": 104.5
+    },
+    {
+      "date": "2026-10",
+      "value": 120.3
     }
   ],
   "last_checked": "2026-12-08",
-  "stale_after": "2026-12-09"
+  "stale_after": "2027-01-09"
 }

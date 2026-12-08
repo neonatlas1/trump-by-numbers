@@ -13,17 +13,17 @@
   },
   "https://www.ice.gov/detain/detainee-death-reporting": {
     "checked": "2026-12-08",
-    "etag": "\"1796686448\"",
+    "etag": "\"1796764889\"",
     "flagged_lm": "2026-08-25",
-    "last_modified": "2026-12-07",
-    "pending_lm": "2026-12-07"
+    "last_modified": "2026-12-08",
+    "pending_lm": "2026-12-08"
   },
   "https://www.ice.gov/statistics": {
     "checked": "2026-12-08",
-    "etag": "\"1796687276\"",
+    "etag": "\"1796767937\"",
     "flagged_lm": "2026-08-25",
-    "last_modified": "2026-12-07",
-    "pending_lm": "2026-12-07"
+    "last_modified": "2026-12-08",
+    "pending_lm": "2026-12-08"
   },
   "https://www.justice.gov/pardon/clemency-statistics": {
     "checked": "2026-08-25",

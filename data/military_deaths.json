@@ -2,9 +2,9 @@
   "id": "military_deaths",
   "name": "US military deaths (current operations)",
   "category": "War & Defense",
-  "value": 23,
+  "value": 25,
   "unit": "deaths",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-08",
   "direction": "up_is_bad",
   "per_operation": {
     "Operation Epic Fury": {
@@ -12,11 +12,11 @@
       "wounded": 419
     },
     "Overseas Operations": {
-      "deaths": 8,
-      "wounded": 452
+      "deaths": 10,
+      "wounded": 467
     }
   },
-  "wounded_total": 871,
+  "wounded_total": 886,
   "source": {
     "name": "Defense Casualty Analysis System (DMDC)",
     "url": "https://dcas.dmdc.osd.mil/dcas/conflictCasualties"
@@ -67,9 +67,9 @@
     },
     {
       "date": "2026-12",
-      "value": 23
+      "value": 25
     }
   ],
   "last_checked": "2026-12-08",
-  "stale_after": "2027-01-03"
+  "stale_after": "2027-01-07"
 }
