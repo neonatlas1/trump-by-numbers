@@ -2,9 +2,9 @@
   "id": "defense_outlays",
   "name": "Defense outlays (fiscal-YTD)",
   "category": "War & Defense",
-  "value": 124.0,
+  "value": 196.7,
   "unit": "$B",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "direction": "neutral",
   "source": {
     "name": "U.S. Treasury Monthly Treasury Statement",
@@ -14,11 +14,11 @@
   "note": "Net outlays of the Department of Defense \u2014 Military Programs, fiscal-year-to-date (military pay, operations, procurement, R&D; excludes VA and civil programs). Congress appropriates; outlays lag decisions.",
   "comparison": {
     "label": "Same point last fiscal year",
-    "value": 95.5
+    "value": 157.4
   },
   "latest_month": {
-    "gross": 123.9,
-    "net": 124.0
+    "gross": 73.1,
+    "net": 72.7
   },
   "series": [
     {
@@ -580,8 +580,12 @@
     {
       "date": "2026-10",
       "value": 124.0
+    },
+    {
+      "date": "2026-11",
+      "value": 196.7
     }
   ],
-  "last_checked": "2026-12-10",
-  "stale_after": "2027-01-09"
+  "last_checked": "2026-12-11",
+  "stale_after": "2027-02-08"
 }

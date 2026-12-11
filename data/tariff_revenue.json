@@ -2,22 +2,22 @@
   "id": "tariff_revenue",
   "name": "Tariff revenue (customs duties, fiscal-YTD)",
   "category": "Trade & Tariffs",
-  "value": 26.0,
+  "value": 51.5,
   "unit": "$B",
-  "as_of": "2026-10",
+  "as_of": "2026-11",
   "direction": "neutral",
-  "net_fytd": 19.2,
-  "month_gross": 26.0,
-  "month_net": 19.2,
+  "net_fytd": 39.1,
+  "month_gross": 25.6,
+  "month_net": 19.9,
   "source": {
     "name": "U.S. Treasury \u2014 Monthly Treasury Statement",
     "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/receipts-of-the-u-s-government"
   },
   "cadence": "Monthly",
-  "note": "Customs duties collected this fiscal year (resets each October). Gross collections; net of refunds $19B. Courts ordered large tariff refunds in 2026, so both are shown \u2014 either alone misleads.",
+  "note": "Customs duties collected this fiscal year (resets each October). Gross collections; net of refunds $39B. Courts ordered large tariff refunds in 2026, so both are shown \u2014 either alone misleads.",
   "comparison": {
     "label": "Same period last fiscal year (gross)",
-    "value": 33.1
+    "value": 64.8
   },
   "series_net": [
     {
@@ -579,6 +579,10 @@
     {
       "date": "2026-10",
       "value": 19.2
+    },
+    {
+      "date": "2026-11",
+      "value": 39.1
     }
   ],
   "series": [
@@ -1141,8 +1145,12 @@
     {
       "date": "2026-10",
       "value": 26.0
+    },
+    {
+      "date": "2026-11",
+      "value": 51.5
     }
   ],
-  "last_checked": "2026-12-10",
-  "stale_after": "2027-01-09"
+  "last_checked": "2026-12-11",
+  "stale_after": "2027-02-08"
 }
