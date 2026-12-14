@@ -4,7 +4,7 @@
   "category": "Executive Power & Governance",
   "value": 296,
   "unit": "orders",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "since": "2025-01-20",
   "direction": "neutral",
   "comparison": {
@@ -913,6 +913,6 @@
       "value": 296
     }
   ],
-  "last_checked": "2026-12-13",
-  "stale_after": "2026-12-25"
+  "last_checked": "2026-12-14",
+  "stale_after": "2026-12-26"
 }
