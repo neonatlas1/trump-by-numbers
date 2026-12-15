@@ -17,7 +17,7 @@
       "full_term": 12
     },
     "obama": {
-      "same_point": 3,
+      "same_point": 4,
       "full_term": 14
     }
   },
@@ -70,6 +70,6 @@
       "value": 13
     }
   ],
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-15",
   "stale_after": "2027-01-01"
 }
