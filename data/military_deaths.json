@@ -4,19 +4,19 @@
   "category": "War & Defense",
   "value": 25,
   "unit": "deaths",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-15",
   "direction": "up_is_bad",
   "per_operation": {
     "Operation Epic Fury": {
       "deaths": 15,
-      "wounded": 419
+      "wounded": 420
     },
     "Overseas Operations": {
       "deaths": 10,
-      "wounded": 467
+      "wounded": 468
     }
   },
-  "wounded_total": 886,
+  "wounded_total": 888,
   "source": {
     "name": "Defense Casualty Analysis System (DMDC)",
     "url": "https://dcas.dmdc.osd.mil/dcas/conflictCasualties"
@@ -70,6 +70,6 @@
       "value": 25
     }
   ],
-  "last_checked": "2026-12-15",
-  "stale_after": "2027-01-07"
+  "last_checked": "2026-12-16",
+  "stale_after": "2027-01-14"
 }
