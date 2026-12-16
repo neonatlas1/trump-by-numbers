@@ -13,15 +13,15 @@
   },
   "https://www.ice.gov/detain/detainee-death-reporting": {
     "checked": "2026-12-16",
-    "etag": "\"1797396603\"",
-    "flagged_lm": "2026-08-25",
+    "etag": "\"1797448223\"",
+    "flagged_lm": "2026-12-16",
     "last_modified": "2026-12-16",
     "pending_lm": "2026-12-16"
   },
   "https://www.ice.gov/statistics": {
     "checked": "2026-12-16",
-    "etag": "\"1797394379\"",
-    "flagged_lm": "2026-08-25",
+    "etag": "\"1797451574\"",
+    "flagged_lm": "2026-12-16",
     "last_modified": "2026-12-16",
     "pending_lm": "2026-12-16"
   },
