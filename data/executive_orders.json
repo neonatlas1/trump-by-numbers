@@ -2,9 +2,9 @@
   "id": "executive_orders",
   "name": "Executive orders signed",
   "category": "Executive Power & Governance",
-  "value": 298,
+  "value": 299,
   "unit": "orders",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "since": "2025-01-20",
   "direction": "neutral",
   "comparison": {
@@ -910,9 +910,9 @@
     },
     {
       "date": "2026-12",
-      "value": 298
+      "value": 299
     }
   ],
-  "last_checked": "2026-12-16",
-  "stale_after": "2026-12-28"
+  "last_checked": "2026-12-17",
+  "stale_after": "2026-12-29"
 }
