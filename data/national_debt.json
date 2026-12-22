@@ -2,9 +2,9 @@
   "id": "national_debt",
   "name": "National debt",
   "category": "Public Finances",
-  "value": 40859375553777.73,
+  "value": 40858694366824.34,
   "unit": "USD",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "direction": "up_is_bad",
   "baseline": {
     "label": "At inauguration (2025-01-17)",
@@ -10016,8 +10016,12 @@
     {
       "date": "2026-12-17",
       "value": 40859375553777.73
+    },
+    {
+      "date": "2026-12-18",
+      "value": 40858694366824.34
     }
   ],
-  "last_checked": "2026-12-21",
-  "stale_after": "2026-12-22"
+  "last_checked": "2026-12-22",
+  "stale_after": "2026-12-23"
 }
