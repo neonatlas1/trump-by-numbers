@@ -2,9 +2,9 @@
   "id": "gas_price",
   "name": "Gas price (regular)",
   "category": "Cost of Living",
-  "value": 3.324,
+  "value": 3.318,
   "unit": "$/gal",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-28",
   "direction": "up_is_bad",
   "baseline": {
     "label": "At inauguration (Jan 2025)",
@@ -7580,8 +7580,12 @@
     {
       "date": "2026-12-21",
       "value": 3.324
+    },
+    {
+      "date": "2026-12-28",
+      "value": 3.318
     }
   ],
-  "last_checked": "2026-12-28",
-  "stale_after": "2027-01-04"
+  "last_checked": "2026-12-29",
+  "stale_after": "2027-01-11"
 }
