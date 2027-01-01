@@ -2,9 +2,9 @@
   "id": "crude_oil",
   "name": "US crude oil production",
   "category": "Energy",
-  "value": 13.991,
+  "value": 13.641,
   "unit": "M b/d",
-  "as_of": "2026-09",
+  "as_of": "2026-10",
   "direction": "neutral",
   "record": {
     "value": 13.995,
@@ -5139,13 +5139,17 @@
     },
     {
       "date": "2026-08",
-      "value": 13.971
+      "value": 13.935
     },
     {
       "date": "2026-09",
-      "value": 13.991
+      "value": 13.929
+    },
+    {
+      "date": "2026-10",
+      "value": 13.641
     }
   ],
-  "last_checked": "2026-12-31",
-  "stale_after": "2026-12-09"
+  "last_checked": "2027-01-01",
+  "stale_after": "2027-01-09"
 }
